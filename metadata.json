@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Pembayaran Yuran JNN Terengganu",
+  "description": "Sistem rekod, pemantauan, dan pelaporan pembayaran yuran bulanan pegawai Jemaah Nazir Negeri Terengganu secara sistematik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
